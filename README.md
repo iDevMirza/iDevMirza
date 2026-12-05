@@ -50,7 +50,7 @@
 
 </div>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=iDevMirza&label=Profile%20Views&color=0891b2&style=flat-square"/>
 <img src="https://img.shields.io/github/followers/iDevMirza?label=Followers&style=flat-square&color=0891b2"/>

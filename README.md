@@ -62,17 +62,15 @@
 <img
   align="right"
   width="290"
-  hspace="25"
-  vspace="10"
   src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif4.gif"
   alt="Coding animation"
 />
 
-I am a **Research Assistant, Software Engineer, and MSc Advanced Computer Science student** at Cardiff Metropolitan University, United Kingdom.
+I am a **Volunteer Research Assistant, Software Engineer, and MSc Advanced Computer Science student** at Cardiff Metropolitan University, United Kingdom.
 
 My work lies at the intersection of **Artificial Intelligence, Healthcare, and Software Engineering**. I am passionate about developing intelligent, reliable, and explainable systems that address real-world challenges.
 
-With over **3 years of professional software development experience**, I aim to bridge the gap between academic research and practical technology.
+With over **3 years of professional software development experience**, I aim to bridge the gap between academic research and practical technology.             
 
 - 🎓 MSc Advanced Computer Science
 - 🔬 Research Assistant — BioEngineering Research Group

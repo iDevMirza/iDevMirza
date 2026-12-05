@@ -235,7 +235,7 @@ Investigating intelligent, interpretable and uncertainty-aware approaches to cli
 
 ## 💼 Software Engineering Experience
 
-<table align="justify">
+<table style="width: 100%; border-collapse: collapse;">
 <tr>
 <td width="50%" valign="top">
 

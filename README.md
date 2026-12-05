@@ -20,7 +20,6 @@
       alt="Connect on LinkedIn"
     />
   </a>
-  &nbsp;
 
   <!-- Medium -->
   <a href="https://medium.com/@mirza.mahmud.dev">
@@ -29,7 +28,6 @@
       alt="Read my articles"
     />
   </a>
-  &nbsp;
 
   <!-- Resume -->
   <a href="https://drive.google.com/file/d/1etwzaxYQ8IU8dz4j_gAtPMKUJ66cLlT9/view?usp=sharing">
@@ -38,7 +36,6 @@
       alt="View my resume"
     />
   </a>
-  &nbsp;
 
   <!-- GitHub -->
   <a href="https://github.com/iDevMirza">

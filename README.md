@@ -11,18 +11,44 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/mirzamahmudhossan">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://medium.com/@mirza.mahmud.dev">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
-</a>
-<a href="https://drive.google.com/file/d/1etwzaxYQ8IU8dz4j_gAtPMKUJ66cLlT9/view?usp=sharing">
-  <img src="https://img.shields.io/badge/Curriculum_Vitae-0891B2?style=for-the-badge&logo=googledrive&logoColor=white"/>
-</a>
-<a href="https://github.com/iDevMirza">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<div align="center">
+
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/mirzamahmudhossan">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161B22"
+      alt="Connect on LinkedIn"
+    />
+  </a>
+  &nbsp;
+
+  <!-- Medium -->
+  <a href="https://medium.com/@mirza.mahmud.dev">
+    <img
+      src="https://img.shields.io/badge/Medium-Read_Articles-444444?style=for-the-badge&logo=medium&logoColor=white&labelColor=161B22"
+      alt="Read my articles"
+    />
+  </a>
+  &nbsp;
+
+  <!-- Resume -->
+  <a href="https://drive.google.com/file/d/1etwzaxYQ8IU8dz4j_gAtPMKUJ66cLlT9/view?usp=sharing">
+    <img
+      src="https://img.shields.io/badge/Resume-View-0891B2?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=161B22"
+      alt="View my resume"
+    />
+  </a>
+  &nbsp;
+
+  <!-- GitHub -->
+  <a href="https://github.com/iDevMirza">
+    <img
+      src="https://img.shields.io/badge/GitHub-Follow-30363D?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22"
+      alt="Follow on GitHub"
+    />
+  </a>
+
+</div>
 
 <br/><br/>
 
@@ -36,7 +62,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="30"/> About Me
 
-<img margin="16px" align="right" width="290" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif4.gif" alt="Coding animation"/>
+<img align="right" width="290" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif4.gif" alt="Coding animation"/>
 
 I am a **Research Assistant, Software Engineer, and MSc Advanced Computer Science student** at Cardiff Metropolitan University, United Kingdom.
 

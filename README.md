@@ -59,9 +59,14 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="30"/> About Me
 
-<table border="0">
-<tr>
-<td valign="top" width="65%">
+<img
+  align="right"
+  width="290"
+  hspace="25"
+  vspace="10"
+  src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif4.gif"
+  alt="Coding animation"
+/>
 
 I am a **Research Assistant, Software Engineer, and MSc Advanced Computer Science student** at Cardiff Metropolitan University, United Kingdom.
 
@@ -78,21 +83,7 @@ With over **3 years of professional software development experience**, I aim to 
 - 🎯 Aspiring PhD Researcher
 - 🤝 Open to research and open-source collaborations
 
-</td>
-
-<td width="30"></td>
-
-<td valign="middle" width="35%">
-
-<img
-  width="290"
-  src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif4.gif"
-  alt="Coding animation"
-/>
-
-</td>
-</tr>
-</table>
+<br clear="both"/>
 
 ---
 

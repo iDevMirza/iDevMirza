@@ -73,7 +73,7 @@ My work lies at the intersection of **Artificial Intelligence, Healthcare, and S
 With over **3 years of professional software development experience**, I aim to bridge the gap between academic research and practical technology.             
 
 - 🎓 MSc Advanced Computer Science
-- 🔬 Research Assistant — BioEngineering Research Group
+- 🔬 Volunteer Research Assistant — EUREKA Robotics Centre
 - 🏛️ Cardiff Metropolitan University, United Kingdom
 - 🧠 Contributing to Alzheimer's disease research
 - 🌍 Exploring AI for climate-related health vulnerability

@@ -36,7 +36,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="30"/> About Me
 
-<img align="right" width="290" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Coding animation"/>
+<img align="right" width="290" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif4.gif" alt="Coding animation"/>
 
 I am a **Research Assistant, Software Engineer, and MSc Advanced Computer Science student** at Cardiff Metropolitan University, United Kingdom.
 

@@ -1,284 +1,422 @@
 
-<h1 align="center">Hi, I'm Mirza Mahmud Hossan 👋</h1>
+<!-- ==================== HEADER ==================== -->
 
-<h3 align="center">
-    AI Researcher | Software Engineer | MSc Advanced Computer Science
-</h3>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=220&section=header&text=Mirza%20Mahmud%20Hossan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Researcher%20%7C%20Software%20Engineer&descAlignY=55&descSize=18"/>
+
+<a href="https://github.com/iDevMirza">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=Research+Assistant+%40+Cardiff+Met;MSc+Advanced+Computer+Science;Artificial+Intelligence+%26+Healthcare;Explainable+%26+Trustworthy+AI;Software+Engineer+with+3%2B+Years+of+Experience;Building+Technology+for+Real-World+Impact" alt="Typing SVG"/>
+</a>
+
+<br/>
+
+<a href="https://linkedin.com/in/mirzamahmudhossan">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://medium.com/@mirza.mahmud.dev">
+  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
+</a>
+<a href="https://drive.google.com/file/d/1etwzaxYQ8IU8dz4j_gAtPMKUJ66cLlT9/view?usp=sharing">
+  <img src="https://img.shields.io/badge/Curriculum_Vitae-0891B2?style=for-the-badge&logo=googledrive&logoColor=white"/>
+</a>
+<a href="https://github.com/iDevMirza">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=iDevMirza&label=Profile%20Views&color=0891b2&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/iDevMirza?label=Followers&style=flat-square&color=0891b2"/>
+<img src="https://img.shields.io/github/stars/iDevMirza?affiliations=OWNER&style=flat-square&color=0891b2"/>
+
+</div>
+
+<!-- ==================== ABOUT ME ==================== -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="30"/> About Me
+
+<img align="right" width="290" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Coding animation"/>
+
+I am a **Research Assistant, Software Engineer, and MSc Advanced Computer Science student** at Cardiff Metropolitan University, United Kingdom.
+
+My work lies at the intersection of **Artificial Intelligence, Healthcare, and Software Engineering**. I am passionate about developing intelligent, reliable, and explainable systems that address real-world challenges.
+
+With over **3 years of professional software development experience**, I aim to bridge the gap between academic research and practical technology.
+
+- 🎓 MSc Advanced Computer Science
+- 🔬 Research Assistant — BioEngineering Research Group
+- 🏛️ Cardiff Metropolitan University, United Kingdom
+- 🧠 Contributing to Alzheimer's disease research
+- 🌍 Exploring AI for climate-related health vulnerability
+- 💻 Experienced Mobile Application Developer
+- 🎯 Aspiring PhD Researcher
+- 🤝 Open to research and open-source collaborations
+
+<br clear="both"/>
+
+---
+
+<!-- ==================== PROFESSIONAL PROFILE ==================== -->
+
+## ⚡ Professional Snapshot
+
+<div align="center">
+
+| 🎓 Academic | 🔬 Research | 💻 Industry | 🌐 Open Source |
+|:---:|:---:|:---:|:---:|
+| MSc Advanced CS | Volunteer Research Assistant | 3+ Years | Published Packages |
+| Cardiff Met | Eureka Robotics Centre | Software Development | Flutter Ecosystem |
+
+</div>
+
+```python
+class MirzaMahmudHossan:
+
+    def __init__(self):
+        self.role = [
+            "Research Assistant",
+            "Software Engineer",
+            "MSc Student"
+        ]
+
+        self.university = "Cardiff Metropolitan University"
+        self.location = "United Kingdom"
+
+        self.research_interests = [
+            "Artificial Intelligence",
+            "Healthcare AI",
+            "Explainable AI",
+            "Trustworthy AI",
+            "Computer Vision",
+            "Uncertainty Quantification"
+        ]
+
+        self.industry_experience = "3+ years"
+
+        self.current_mission = (
+            "Transform research into meaningful technology."
+        )
+
+    def collaborate(self):
+        return "Open to research, innovation and open source."
+```
+
+---
+
+<!-- ==================== RESEARCH ==================== -->
+
+## 🔬 Research & Innovation
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧠 Alzheimer's Disease Research</h3>
 
 <p align="center">
-    Building intelligent, trustworthy and impactful technology
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Brain.png" width="90"/>
 </p>
+
+**Affiliation:** BioEngineering Research Group (BRG)
+
+**Institution:** Cardiff Metropolitan University
+
+Contributing to Alzheimer's disease research and exploring the application of artificial intelligence in biomedical research and healthcare.
+
+<p>
+  <img src="https://img.shields.io/badge/Biomedical_Research-164E63?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Healthcare-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-0E7490?style=flat-square"/>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🌍 Climate & Health AI</h3>
 
 <p align="center">
-    <a href="https://linkedin.com/in/mirzamahmudhossan">
-        <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://medium.com/@dev.mirzamahmud">
-        <img src="https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-    </a>
-    <a href="https://drive.google.com/file/d/1E3WTc6yypr3CQvETEGoCtFcHiaEHfuu0/view">
-        <img src="https://img.shields.io/badge/Resume-View_CV-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" />
-    </a>
-    <a href="https://github.com/iDevMirza">
-        <img src="https://img.shields.io/github/followers/iDevMirza?style=for-the-badge&logo=github&label=Followers" />
-    </a>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20Showing%20Europe-Africa.png" width="90"/>
 </p>
 
----
+**MSc Dissertation Research**
 
-## 👨‍💻 About Me
+**Explainable and Uncertainty-Aware AI for Climate-Related Health Vulnerability Assessment**
 
-I am a Research Assistant and MSc Advanced Computer Science student
-at Cardiff Metropolitan University, United Kingdom, with over
-3 years of professional software development experience.
+Investigating intelligent, interpretable and uncertainty-aware approaches to climate-related health vulnerability assessment.
 
-My interests lie at the intersection of Artificial Intelligence,
-Healthcare, and Software Engineering. I am passionate about developing
-intelligent, explainable, and reliable systems that address real-world
-challenges and create meaningful societal impact.
+<p>
+  <img src="https://img.shields.io/badge/Climate_Health-164E63?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Explainable_AI-0891B2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Uncertainty-0E7490?style=flat-square"/>
+</p>
 
-With an industry background in mobile application development,
-software architecture, and real-time systems, I aim to bridge
-the gap between academic research and practical technology.
+</td>
+</tr>
+</table>
 
-- 🎓 MSc Advanced Computer Science — Cardiff Metropolitan University
-- 🔬 Research Assistant — BioEngineering Research Group (BRG)
-- 🧠 Currently contributing to Alzheimer's disease research
-- 🌍 Exploring AI for climate-related health vulnerability assessment
-- 💻 3+ years of professional software development experience
-- 🤝 Open to research collaborations and open-source contributions
-- 🎯 Aspiring PhD researcher in Artificial Intelligence
+### Research Interests
 
----
+<div align="center">
 
-## 🔬 Research Interests
+![AI](https://img.shields.io/badge/Artificial_Intelligence-0D1117?style=for-the-badge&logo=openai&logoColor=22D3EE)
+![ML](https://img.shields.io/badge/Machine_Learning-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=22D3EE)
+![DL](https://img.shields.io/badge/Deep_Learning-0D1117?style=for-the-badge&logo=pytorch&logoColor=22D3EE)
+![CV](https://img.shields.io/badge/Computer_Vision-0D1117?style=for-the-badge&logo=opencv&logoColor=22D3EE)
+![XAI](https://img.shields.io/badge/Explainable_AI-0D1117?style=for-the-badge&logoColor=22D3EE)
+![Healthcare](https://img.shields.io/badge/Healthcare_AI-0D1117?style=for-the-badge&logoColor=22D3EE)
+![Uncertainty](https://img.shields.io/badge/Uncertainty_Quantification-0D1117?style=for-the-badge)
+![Trustworthy](https://img.shields.io/badge/Trustworthy_AI-0D1117?style=for-the-badge)
+![LLM](https://img.shields.io/badge/Large_Language_Models-0D1117?style=for-the-badge)
+![Climate](https://img.shields.io/badge/Climate_and_Environmental_Health-0D1117?style=for-the-badge)
 
-- Artificial Intelligence and Machine Learning
-- Deep Learning and Computer Vision
-- Explainable Artificial Intelligence (XAI)
-- Uncertainty Quantification and Trustworthy AI
-- AI for Healthcare and Biomedical Applications
-- Medical Image Analysis
-- Climate and Environmental Health
-- Large Language Models and Generative AI
+</div>
 
 ---
 
-## 📚 Current Research
+<!-- ==================== TECHNOLOGY STACK ==================== -->
 
-### Alzheimer's Disease Research
+## 🛠️ Technology Arsenal
 
-**BioEngineering Research Group (BRG)**  
-Cardiff Metropolitan University, United Kingdom
-
-Contributing to research focused on Alzheimer's disease while
-exploring the intersection of artificial intelligence, healthcare,
-and biomedical research.
-
-### MSc Dissertation
-
-**Explainable and Uncertainty-Aware AI for Climate-Related
-Health Vulnerability Assessment**
-
-This research explores the use of artificial intelligence to assess
-climate-related health vulnerability, with a focus on model
-interpretability, uncertainty estimation, and reliable
-decision-support systems.
-
-**Research Focus:**
-
-- Climate and health data analysis
-- Machine learning-based vulnerability assessment
-- Explainable AI techniques
-- Prediction uncertainty and model reliability
-- Intelligent decision-support applications
-
----
-
-## 🛠️ Technical Skills
+<div align="center">
 
 ### Artificial Intelligence & Data Science
 
-<p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-    <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark" />
+
+<br/><br/>
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 
 ### Programming Languages
 
-<p>
-    <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-    <img src="https://img.shields.io/badge/Kotlin-Basic-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,dart,java,kotlin&theme=dark" />
 
-### Mobile & Application Development
+### Mobile Application Development
 
-<p>
-    <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-    <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-    <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-    <img src="https://img.shields.io/badge/BLoC-02569B?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Provider-0175C2?style=for-the-badge" />
-</p>
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio,firebase&theme=dark" />
 
-### Backend, Databases & Networking
+<br/><br/>
 
-<p>
-    <img src="https://img.shields.io/badge/Dart_Frog-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-    <img src="https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-    <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
-    <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-    <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
-</p>
+![BLoC](https://img.shields.io/badge/BLoC-02569B?style=flat-square)
+![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=flat-square)
+![Provider](https://img.shields.io/badge/Provider-0175C2?style=flat-square)
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,firebase&theme=dark" />
+
+<br/><br/>
+
+![Fast API](https://img.shields.io/badge/FAST_API-0175C2?style=flat-square&logo=dart)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc)
+![Socket.io](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio)
 
 ### Development Tools & CI/CD
 
-<p>
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-    <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-    <img src="https://img.shields.io/badge/Codemagic-F45E3F?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,idea,postman&theme=dark" />
 
-### Software Architecture & Engineering
+<br/><br/>
 
-- Clean Architecture
-- SOLID Principles
-- Model-View-Controller (MVC)
-- Reactive Programming
-- Advanced State Management
-- Scalable Application Development
-- CI/CD Automation
+![Codemagic](https://img.shields.io/badge/Codemagic-F45E3F?style=flat-square)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-164E63?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID_Principles-0891B2?style=flat-square)
+![MVC](https://img.shields.io/badge/MVC-0E7490?style=flat-square)
+
+</div>
 
 ---
 
-## 🚀 Professional Experience
+<!-- ==================== EXPERIENCE ==================== -->
 
-My professional software engineering experience includes:
+## 💼 Software Engineering Experience
 
-- Developing scalable and high-performance mobile applications.
-- Delivering production applications used by thousands of users.
-- Designing maintainable and reusable software architectures.
-- Integrating REST APIs and real-time communication systems.
-- Implementing automated build and deployment pipelines.
-- Mentoring junior developers and contributing to open-source software.
-- Applying analytical and problem-solving skills to complex
-  technical challenges.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Application Development
+
+- Scalable mobile applications
+- Production-ready software
+- Cross-platform development
+- Advanced state management
+- Performance optimisation
+- Real-time communication systems
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Engineering Practices
+
+- Clean Architecture & SOLID
+- REST API integration
+- CI/CD automation
+- Maintainable codebases
+- Technical problem-solving
+- Developer mentoring
+
+</td>
+</tr>
+</table>
 
 ---
+
+<!-- ==================== OPEN SOURCE ==================== -->
 
 ## 📦 Open Source Contributions
 
-### Smart Response Builder
+<div align="center">
 
-A Flutter package designed to simplify API response handling
-through a unified approach to loading, error, empty, and
-success states.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[![pub package](https://img.shields.io/pub/v/smart_response_builder.svg)](https://pub.dev/packages/smart_response_builder)
+<h3>Smart Response Builder</h3>
 
-[Package & Documentation](https://pub.dev/packages/smart_response_builder)
+<img src="https://img.shields.io/badge/Flutter-Package-02569B?style=for-the-badge&logo=flutter"/>
 
-### Flutter Unified Image Picker
+<br/><br/>
 
-A Flutter plugin providing a unified image selection experience
-with camera and gallery integration through an intuitive,
-draggable user interface.
+A Flutter package for unified API response handling, including loading, success, error and empty states.
 
-[![pub package](https://img.shields.io/pub/v/flutter_unified_image_picker.svg)](https://pub.dev/packages/flutter_unified_image_picker)
+<br/><br/>
 
-[Package & Documentation](https://pub.dev/packages/flutter_unified_image_picker)
+<a href="https://pub.dev/packages/smart_response_builder">
+  <img src="https://img.shields.io/pub/v/smart_response_builder?style=flat-square&color=0891B2"/>
+</a>
+
+<br/><br/>
+
+<a href="https://pub.dev/packages/smart_response_builder">
+  <img src="https://img.shields.io/badge/View_Package-164E63?style=for-the-badge&logo=dart&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>Flutter Unified Image Picker</h3>
+
+<img src="https://img.shields.io/badge/Flutter-Plugin-02569B?style=for-the-badge&logo=flutter"/>
+
+<br/><br/>
+
+A Flutter plugin that simplifies camera and gallery integration with an intuitive, draggable interface.
+
+<br/><br/>
+
+<a href="https://pub.dev/packages/flutter_unified_image_picker">
+  <img src="https://img.shields.io/pub/v/flutter_unified_image_picker?style=flat-square&color=0891B2"/>
+</a>
+
+<br/><br/>
+
+<a href="https://pub.dev/packages/flutter_unified_image_picker">
+  <img src="https://img.shields.io/badge/View_Package-164E63?style=for-the-badge&logo=dart&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-    <img
-        width="49%"
-        src="https://github-readme-stats.vercel.app/api?username=iDevMirza&show_icons=true&theme=transparent&hide_border=true"
-        alt="GitHub Statistics"
-    />
-    <img
-        width="49%"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=iDevMirza&layout=compact&theme=transparent&hide_border=true"
-        alt="Most Used Languages"
-    />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iDevMirza&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iDevMirza&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=iDevMirza&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+
 </div>
+
+### 📈 Contribution Activity
 
 <div align="center">
-    <img
-        width="98%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iDevMirza&theme=github_dark"
-        alt="GitHub Contribution Overview"
-    />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iDevMirza&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&area_color=164e63&hide_border=true"/>
+
 </div>
+
+### 📉 Detailed Profile Metrics
 
 <div align="center">
-    <img
-        width="32.5%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iDevMirza&theme=github_dark"
-        alt="Profile Statistics"
-    />
-    <img
-        width="32.5%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iDevMirza&theme=github_dark"
-        alt="Repositories per Language"
-    />
-    <img
-        width="32.5%"
-        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iDevMirza&theme=github_dark&utcOffset=0"
-        alt="Productive Time"
-    />
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iDevMirza&theme=github_dark"/>
+
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iDevMirza&theme=github_dark"/>
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iDevMirza&theme=github_dark"/>
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iDevMirza&theme=github_dark&utcOffset=0"/>
+
 </div>
 
 ---
 
-## 🤝 Research & Collaboration
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-I welcome opportunities to collaborate on:
+## 🐍 Contribution Snake
 
-- Artificial intelligence and machine learning research
-- Healthcare and biomedical technology
-- Explainable and trustworthy AI systems
-- Research-driven software development
-- Interdisciplinary research projects
-- Open-source initiatives
-- PhD research opportunities
+<div align="center">
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iDevMirza/iDevMirza/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iDevMirza/iDevMirza/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/iDevMirza/iDevMirza/output/github-contribution-grid-snake.svg"/>
+</picture>
 
-## 🌐 Connect With Me
-
-<p align="center">
-    <a href="https://linkedin.com/in/mirzamahmudhossan">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://medium.com/@dev.mirzamahmud">
-        <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-    </a>
-    <a href="https://github.com/iDevMirza">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-</p>
+</div>
 
 ---
 
-<p align="center">
-    <i>Transforming research into technology, and technology into meaningful impact.</i>
-</p>
+<!-- ==================== COLLABORATION ==================== -->
 
-<p align="center">
-    <img src="https://komarev.com/ghpvc/?username=iDevMirza&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+## 🤝 Let's Collaborate
+
+<div align="center">
+
+I am open to opportunities that combine research, engineering and innovation.
+
+| 🔬 Research | 💡 Innovation | 💻 Engineering |
+|:---:|:---:|:---:|
+| Healthcare AI | AI-powered applications | Open-source projects |
+| Explainable AI | Climate & health technology | Mobile development |
+| PhD opportunities | Interdisciplinary research | Software architecture |
+
+<br/>
+
+<a href="https://linkedin.com/in/mirzamahmudhossan">
+  <img src="https://img.shields.io/badge/Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://medium.com/@mirza.mahmud.dev">
+  <img src="https://img.shields.io/badge/Read_My_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
+
+### From research to innovation. From innovation to impact.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Research.+Build.+Innovate.+Repeat.;Making+Technology+Meaningful." />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=120&section=footer"/>
+
+</div>
